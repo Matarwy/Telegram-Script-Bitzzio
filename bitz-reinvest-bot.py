@@ -2,6 +2,8 @@ from ReinvestClient import ReinvestClient
 from util import makeDateObject
 import time, schedule, logging, json
 
+import utils.transport
+import utils.session
 data = json.load(open('app_config.json'))
 phoneNumber = data["phone-number"]
 lastReinvestTime = makeDateObject(data["lastReinvest"], "%d/%m/%Y %H:%M")
